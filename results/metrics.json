@@ -1,0 +1,15 @@
+{
+  "gps_horizontal_rmse_m": 4.603431603060937,
+  "mapmatch_along_rmse_m": 3.0309654929797154,
+  "fusion_along_rmse_m": 1.8455852947533822,
+  "fusion_along_mae_m": 1.3667454292212777,
+  "fusion_along_p95_m": 4.039059014278962,
+  "defect_prior_mae_m": 3.609273130164046,
+  "defect_fused_mae_m": 1.5025775782027229,
+  "n_samples": 1386,
+  "n_landmarks": 10,
+  "n_landmark_obs": 363,
+  "n_defects": 12,
+  "improvement_vs_mapmatch_pct": 39.10899681873305,
+  "defect_improvement_pct": 58.36897003872829
+}
