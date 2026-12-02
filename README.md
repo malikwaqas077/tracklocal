@@ -1,7 +1,7 @@
 # TrackLocal
 
 **Multimodal track-level localisation for rail defect placement.**  
-Dashboard: `streamlit run app.py`
+Walkthrough video: [docs/TrackLocal_Demo_Waqas_Ahmad.mp4](docs/TrackLocal_Demo_Waqas_Ahmad.mp4) · dashboard: `streamlit run app.py`
 
 A self-initiated demo built for the University of Derby × Sperry Rail KTP
 (*AI and Data Scientist (Railway Industry)*, ref 0357-26). All data is **synthetic**:
